@@ -1,18 +1,39 @@
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://example.org/ontologies/aeroport#"
-     xml:base="http://example.org/ontologies/aeroport"
+<rdf:RDF xmlns="https://melissameziani.github.io/ontologie-aeroport/aeroport#"
+     xml:base="https://melissameziani.github.io/ontologie-aeroport/aeroport"
+     xmlns:aeroport="https://melissameziani.github.io/ontologie-aeroport/aeroport#"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:swrl="http://www.w3.org/2003/11/swrl#"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-     xmlns:aero="http://example.org/ontologies/aeroport#">
-    <owl:Ontology rdf:about="http://example.org/ontologies/aeroport">
+     xmlns:aero="http://example.org/ontologies/aeroport#"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <owl:Ontology rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport">
         <rdfs:label xml:lang="fr">Ontologie Aéroport</rdfs:label>
-        <owl:versionInfo>1.0</owl:versionInfo>
+        <dc:creator>BOUSSAD Manal</dc:creator>
+        <dc:creator>MEZIANI Melissa</dc:creator>
+        <owl:versionInfo>2.0</owl:versionInfo>
         <rdfs:comment xml:lang="fr">Ontologie du domaine aéroportuaire construite avec la méthodologie METHONTOLOGY.</rdfs:comment>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
     
 
 
@@ -27,337 +48,422 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aAeroport -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aAeroport -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aAeroport">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aAeroport">
         <rdfs:label xml:lang="fr">aAeroport</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de estSitueDans.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aBillet -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aBillet -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aBillet">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aBillet">
         <rdfs:label xml:lang="fr">aBillet</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de concerneVol.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#concerneVol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aPorte -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aPorte -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aPorte">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPorte">
         <rdfs:label xml:lang="fr">aPorte</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un terminal à ses portes d&apos;embarquement.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aPourAeroportArrivee -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aPourAeroportArrivee">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">aPourAeroportArrivee</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un vol à son aéroport d&apos;arrivée.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aPourAeroportDepart -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aPourAeroportDepart">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">aPourAeroportDepart</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un vol à son aéroport de départ.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aPourStatut -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourPersonnelCabine -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aPourStatut">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourPersonnelCabine">
+        <rdfs:label xml:lang="fr">aPourPersonnelCabine</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relation inverse de assureServiceCabine.</rdfs:comment>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#assureServiceCabine"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">aPourStatut</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un vol à son statut courant.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#aTerminal -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aTerminal -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#aTerminal">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aTerminal">
         <rdfs:label xml:lang="fr">aTerminal</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un aéroport à ses terminaux.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#accueilleVol -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#aVille -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#accueilleVol">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aVille">
+        <rdfs:label xml:lang="fr">aVille</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relation inverse de estDansPays.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#accueilleVol -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#accueilleVol">
         <rdfs:label xml:lang="fr">accueilleVol</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de partDe.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#partDe"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#appartientAAeroport -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAAeroport -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#appartientAAeroport">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAAeroport">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">appartientAAeroport</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de aTerminal.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#aTerminal"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aTerminal"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#appartientAPassager -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAPassager -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#appartientAPassager">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAPassager">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">appartientAPassager</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de possedeBagage.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Bagage"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#possedeBagage"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBagage"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#concerneVol -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#assureServiceCabine -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#concerneVol">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#assureServiceCabine">
+        <rdfs:label xml:lang="fr">assureServiceCabine</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relie une hôtesse ou un steward aux vols sur lesquels il assure le service en cabine.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">concerneVol</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un billet au vol pour lequel il est émis.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#effectue -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#effectue -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#effectue">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#effectue">
         <rdfs:label xml:lang="fr">effectue</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de effectuePar.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#effectuePar"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#effectuePar"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#effectuePar -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#effectuePar -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#effectuePar">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#effectuePar">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">effectuePar</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un vol à l&apos;avion qui le réalise.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#emploie -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#emploie -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#emploie">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#emploie">
         <rdfs:label xml:lang="fr">emploie</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de travaillePour.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Employe"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#travaillePour"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#travaillePour"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#enConflitAvec -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#enConflitAvec">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
         <rdfs:label xml:lang="fr">enConflitAvec</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie deux vols différents affectés à la même porte d&apos;embarquement à la même date et heure de départ.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estAeroportArriveeDe -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistre -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estAeroportArriveeDe">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistre">
+        <rdfs:label xml:lang="fr">enregistre</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relie un agent d&apos;enregistrement aux passagers qu&apos;il enregistre.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportArriveeDe -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportArriveeDe">
         <rdfs:label xml:lang="fr">estAeroportArriveeDe</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de aPourAeroportArrivee.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportArrivee"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estAeroportDepartDe -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportDepartDe -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estAeroportDepartDe">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportDepartDe">
         <rdfs:label xml:lang="fr">estAeroportDepartDe</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de aPourAeroportDepart.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportDepart"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estDansTerminal -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estDansTerminal">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label xml:lang="fr">estDansPays</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relie une ville au pays où elle se trouve.</rdfs:comment>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansTerminal -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansTerminal">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">estDansTerminal</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de aPorte.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#aPorte"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPorte"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estDetenuPar -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estDetenuPar -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estDetenuPar">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDetenuPar">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">estDetenuPar</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de possedeBillet.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#possedeBillet"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estOperePar -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estEnregistrePar -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estOperePar">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estEnregistrePar">
+        <rdfs:label xml:lang="fr">estEnregistrePar</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relation inverse de enregistre.</rdfs:comment>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estOperePar -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estOperePar">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">estOperePar</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de opere.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#opere"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#opere"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estPilotePar -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estPilotePar -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estPilotePar">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estPilotePar">
         <rdfs:label xml:lang="fr">estPilotePar</rdfs:label>
         <rdfs:comment xml:lang="fr">Relation inverse de pilote.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Pilote"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:inverseOf rdf:resource="http://example.org/ontologies/aeroport#pilote"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilote"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#estSitueDans -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#estSitueDans">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">estSitueDans</rdfs:label>
-        <rdfs:comment xml:lang="fr">Relie un aéroport au pays où il est situé.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
+        <rdfs:comment xml:lang="fr">Relie un aéroport à la ville qu&apos;il dessert.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#opere -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#opere -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#opere">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#opere">
         <rdfs:label xml:lang="fr">opere</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie une compagnie aérienne aux vols qu&apos;elle exploite.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#partDe -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#partDe">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">partDe</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un vol à la porte d&apos;embarquement qui lui est affectée.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#pilote -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#pilote -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#pilote">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilote">
         <rdfs:label xml:lang="fr">pilote</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un pilote aux vols qu&apos;il conduit.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Pilote"/>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#possedeBagage -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBagage -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#possedeBagage">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBagage">
         <rdfs:label xml:lang="fr">possedeBagage</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un passager à ses bagages.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Bagage"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#possedeBillet -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#possedeBillet">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet">
         <rdfs:label xml:lang="fr">possedeBillet</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un passager à ses billets.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
     </owl:ObjectProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#travaillePour -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#travaillePour -->
 
-    <owl:ObjectProperty rdf:about="http://example.org/ontologies/aeroport#travaillePour">
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#travaillePour">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">travaillePour</rdfs:label>
         <rdfs:comment xml:lang="fr">Relie un employé à la compagnie aérienne qui l&apos;emploie.</rdfs:comment>
-        <rdfs:range rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Employe"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#voyageSur -->
+
+    <owl:ObjectProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#voyageSur">
+        <rdfs:label xml:lang="fr">voyageSur</rdfs:label>
+        <rdfs:comment xml:lang="fr">Relie un passager aux vols sur lesquels il voyage ; déduite par la chaîne possedeBillet puis concerneVol.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+        <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
+        </owl:propertyChainAxiom>
     </owl:ObjectProperty>
     
 
@@ -373,30 +479,58 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#capacite -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#capacite -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#capacite">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#capacite">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">capacite</rdfs:label>
         <rdfs:comment xml:lang="fr">Nombre maximal de passagers qu&apos;un avion peut transporter.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#codeIATA -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#codeIATA">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label xml:lang="fr">classeVoyage</rdfs:label>
+        <rdfs:comment xml:lang="fr">Classe de voyage d&apos;un billet : Economique ou Affaires.</rdfs:comment>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:range>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </rdfs:range>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#codeIATA -->
+
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeIATA">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">codeIATA</rdfs:label>
-        <rdfs:comment xml:lang="fr">Code international attribué par l&apos;IATA : 3 lettres pour un aéroport, 2 caractères pour une compagnie aérienne.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Code international IATA : 3 lettres pour un aéroport, 2 caractères pour une compagnie aérienne.</rdfs:comment>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Aeroport"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
@@ -404,44 +538,57 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#dateHeureDepart -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#dateHeureDepart">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">dateHeureDepart</rdfs:label>
         <rdfs:comment xml:lang="fr">Date et heure prévues pour le départ d&apos;un vol.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#immatriculation -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#immatriculation -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#immatriculation">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#immatriculation">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">immatriculation</rdfs:label>
         <rdfs:comment xml:lang="fr">Identifiant unique d&apos;un avion.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#nom -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#matricule -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#nom">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#matricule">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label xml:lang="fr">matricule</rdfs:label>
+        <rdfs:comment xml:lang="fr">Numéro d&apos;identification unique d&apos;un employé.</rdfs:comment>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#nom -->
+
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nom">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">nom</rdfs:label>
-        <rdfs:comment xml:lang="fr">Nom désignant une personne, une compagnie aérienne, un aéroport ou un pays.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Nom d&apos;une personne, d&apos;une compagnie aérienne, d&apos;un aéroport, d&apos;une ville ou d&apos;un pays.</rdfs:comment>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:domain>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Aeroport"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Pays"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Personne"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:domain>
@@ -449,61 +596,61 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#numeroBillet -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroBillet -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#numeroBillet">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroBillet">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">numeroBillet</rdfs:label>
         <rdfs:comment xml:lang="fr">Identifiant unique d&apos;un billet.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#numeroPasseport -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPasseport -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#numeroPasseport">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPasseport">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">numeroPasseport</rdfs:label>
-        <rdfs:comment xml:lang="fr">Numéro du passeport d&apos;un passager.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
+        <rdfs:comment xml:lang="fr">Numéro du passeport d&apos;un passager (exigé seulement pour un vol international).</rdfs:comment>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#numeroPorte -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPorte -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#numeroPorte">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPorte">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">numeroPorte</rdfs:label>
         <rdfs:comment xml:lang="fr">Identifiant d&apos;une porte d&apos;embarquement dans un terminal.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#numeroVol -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroVol -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#numeroVol">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroVol">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">numeroVol</rdfs:label>
-        <rdfs:comment xml:lang="fr">Identifiant commercial d&apos;un vol, formé du code de la compagnie suivi d&apos;un numéro.</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+        <rdfs:comment xml:lang="fr">Identifiant commercial d&apos;un vol : code de la compagnie suivi d&apos;un numéro.</rdfs:comment>
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
     </owl:DatatypeProperty>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#poids -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#poids -->
 
-    <owl:DatatypeProperty rdf:about="http://example.org/ontologies/aeroport#poids">
+    <owl:DatatypeProperty rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#poids">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:label xml:lang="fr">poids</rdfs:label>
         <rdfs:comment xml:lang="fr">Poids d&apos;un bagage, exprimé en kilogrammes (0 &lt; poids ≤ 32).</rdfs:comment>
-        <rdfs:domain rdf:resource="http://example.org/ontologies/aeroport#Bagage"/>
+        <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
         <rdfs:range>
             <rdfs:Datatype>
                 <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
@@ -535,7 +682,7 @@
     <!-- http://dbpedia.org/ontology/Airline -->
 
     <owl:Class rdf:about="http://dbpedia.org/ontology/Airline">
-        <owl:equivalentClass rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
+        <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
     </owl:Class>
     
 
@@ -543,7 +690,7 @@
     <!-- http://dbpedia.org/ontology/Airport -->
 
     <owl:Class rdf:about="http://dbpedia.org/ontology/Airport">
-        <owl:equivalentClass rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
+        <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
     </owl:Class>
     
 
@@ -551,32 +698,32 @@
     <!-- http://dbpedia.org/ontology/Country -->
 
     <owl:Class rdf:about="http://dbpedia.org/ontology/Country">
-        <owl:equivalentClass rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
+        <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Aeroport -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Aeroport">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport">
         <rdfs:label xml:lang="fr">Aeroport</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aTerminal"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aTerminal"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aTerminal"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aTerminal"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Infrastructure aménagée pour le départ et l&apos;arrivée des vols et l&apos;accueil des passagers.</rdfs:comment>
@@ -584,25 +731,30 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#AgentEnregistrement -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#AgentEnregistrement">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement">
         <rdfs:label xml:lang="fr">AgentEnregistrement</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Employe"/>
-        <owl:disjointWith rdf:resource="http://example.org/ontologies/aeroport#Pilote"/>
-        <rdfs:comment xml:lang="fr">Employé chargé d&apos;enregistrer les passagers et leurs bagages avant l&apos;embarquement.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistre"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="fr">Employé chargé d&apos;enregistrer les passagers avant l&apos;embarquement.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Avion -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Avion">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion">
         <rdfs:label xml:lang="fr">Avion</rdfs:label>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#effectue"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#effectue"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Appareil de transport aérien utilisé pour effectuer des vols.</rdfs:comment>
@@ -610,14 +762,14 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Bagage -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Bagage">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage">
         <rdfs:label xml:lang="fr">Bagage</rdfs:label>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#appartientAPassager"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAPassager"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Objet appartenant à un passager et transporté lors de son voyage.</rdfs:comment>
@@ -625,20 +777,28 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Billet -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Billet">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet">
         <rdfs:label xml:lang="fr">Billet</rdfs:label>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#estDetenuPar"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#concerneVol"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDetenuPar"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Document qui donne à un passager le droit de voyager sur un vol déterminé.</rdfs:comment>
@@ -646,14 +806,57 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#CompagnieAerienne -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#CompagnieAerienne">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires">
+        <rdfs:label xml:lang="fr">BilletAffaires</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <owl:disjointWith rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique"/>
+        <rdfs:comment xml:lang="fr">Billet de la classe de voyage Affaires.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique -->
+
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique">
+        <rdfs:label xml:lang="fr">BilletEconomique</rdfs:label>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <rdfs:comment xml:lang="fr">Billet de la classe de voyage Économique.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne -->
+
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne">
         <rdfs:label xml:lang="fr">CompagnieAerienne</rdfs:label>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#opere"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#opere"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Entreprise qui exploite des avions pour assurer des vols.</rdfs:comment>
@@ -661,15 +864,15 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Employe -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Employe">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe">
         <rdfs:label xml:lang="fr">Employe</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Personne"/>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#travaillePour"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#travaillePour"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Personne qui travaille pour une compagnie aérienne.</rdfs:comment>
@@ -677,49 +880,76 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Infrastructure -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Infrastructure">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward">
+        <rdfs:label xml:lang="fr">HotesseSteward</rdfs:label>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#assureServiceCabine"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="fr">Employé chargé du service et de la sécurité des passagers dans la cabine pendant le vol.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure -->
+
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure">
         <rdfs:label xml:lang="fr">Infrastructure</rdfs:label>
         <rdfs:comment xml:lang="fr">Installation physique destinée au traitement des vols et des passagers.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Passager -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Passager">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager">
         <rdfs:label xml:lang="fr">Passager</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Personne"/>
-        <rdfs:comment xml:lang="fr">Personne qui voyage à bord d&apos;un vol, munie d&apos;un billet.</rdfs:comment>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
+                        <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+        <rdfs:comment xml:lang="fr">Personne qui possède au moins un billet.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Pays -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Pays">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays">
         <rdfs:label xml:lang="fr">Pays</rdfs:label>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aAeroport"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aVille"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="fr">Territoire national dans lequel se situe un aéroport.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Territoire national dans lequel se situent des villes.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Personne -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Personne">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne">
         <rdfs:label xml:lang="fr">Personne</rdfs:label>
         <owl:equivalentClass>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Employe"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Passager"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
                 </owl:unionOf>
             </owl:Class>
         </owl:equivalentClass>
@@ -728,15 +958,15 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Pilote -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Pilote">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote">
         <rdfs:label xml:lang="fr">Pilote</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Employe"/>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#pilote"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilote"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Employé chargé de conduire l&apos;avion qui effectue un vol.</rdfs:comment>
@@ -744,56 +974,56 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#PorteEmbarquement -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#PorteEmbarquement">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement">
         <rdfs:label xml:lang="fr">PorteEmbarquement</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#estDansTerminal"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansTerminal"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:comment xml:lang="fr">Point d&apos;accès d&apos;un terminal par lequel les passagers embarquent à bord de l&apos;avion.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Point d&apos;accès d&apos;un terminal par lequel les passagers embarquent à bord de l&apos;avion (gate).</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#StatutVol -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#StatutVol">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol">
         <rdfs:label xml:lang="fr">StatutVol</rdfs:label>
         <owl:equivalentClass>
             <owl:Class>
                 <owl:oneOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Atterri"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Programme"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Annule"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Retarde"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Atterri"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule"/>
                 </owl:oneOf>
             </owl:Class>
         </owl:equivalentClass>
-        <rdfs:comment xml:lang="fr">Situation d&apos;un vol à un moment donné.</rdfs:comment>
+        <rdfs:comment xml:lang="fr">Situation d&apos;un vol à un moment donné : à l&apos;heure, retardé, annulé ou atterri.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Terminal -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Terminal">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal">
         <rdfs:label xml:lang="fr">Terminal</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Infrastructure"/>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#appartientAAeroport"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPorte"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aPorte"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAAeroport"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Bâtiment d&apos;un aéroport où les passagers sont accueillis avant le départ et après l&apos;arrivée.</rdfs:comment>
@@ -801,52 +1031,67 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#Vol -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#Vol">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville">
+        <rdfs:label xml:lang="fr">Ville</rdfs:label>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="fr">Agglomération desservie par un aéroport et située dans un pays.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol -->
+
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol">
         <rdfs:label xml:lang="fr">Vol</rdfs:label>
         <rdfs:subClassOf>
             <owl:Class>
                 <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#VolInternational"/>
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#VolNational"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+                    <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
                 </owl:unionOf>
             </owl:Class>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aPourStatut"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportDepart"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportArrivee"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estOperePar"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#partDe"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#effectuePar"/>
-                <owl:allValuesFrom rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#effectuePar"/>
+                <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#estOperePar"/>
-                <owl:someValuesFrom rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
+                <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee"/>
+                <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:comment xml:lang="fr">Déplacement programmé d&apos;un avion d&apos;un aéroport de départ vers un aéroport d&apos;arrivée, identifié par un numéro de vol.</rdfs:comment>
@@ -854,43 +1099,23 @@
     
 
 
-    <!-- http://example.org/ontologies/aeroport#VolInternational -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#VolInternational">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational">
         <rdfs:label xml:lang="fr">VolInternational</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <owl:disjointWith rdf:resource="http://example.org/ontologies/aeroport#VolNational"/>
-        <rdfs:comment xml:lang="fr">Vol dont l&apos;aéroport de départ et l&apos;aéroport d&apos;arrivée sont situés dans des pays différents.</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <owl:disjointWith rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
+        <rdfs:comment xml:lang="fr">Vol dont les aéroports de départ et d&apos;arrivée sont situés dans des pays différents.</rdfs:comment>
     </owl:Class>
     
 
 
-    <!-- http://example.org/ontologies/aeroport#VolNational -->
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational -->
 
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#VolNational">
+    <owl:Class rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational">
         <rdfs:label xml:lang="fr">VolNational</rdfs:label>
-        <rdfs:subClassOf rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <rdfs:comment xml:lang="fr">Vol dont l&apos;aéroport de départ et l&apos;aéroport d&apos;arrivée sont situés dans le même pays.</rdfs:comment>
-    </owl:Class>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#VolRetarde -->
-
-    <owl:Class rdf:about="http://example.org/ontologies/aeroport#VolRetarde">
-        <rdfs:label xml:lang="fr">VolRetarde</rdfs:label>
-        <owl:equivalentClass>
-            <owl:Class>
-                <owl:intersectionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Vol"/>
-                    <owl:Restriction>
-                        <owl:onProperty rdf:resource="http://example.org/ontologies/aeroport#aPourStatut"/>
-                        <owl:hasValue rdf:resource="http://example.org/ontologies/aeroport#Retarde"/>
-                    </owl:Restriction>
-                </owl:intersectionOf>
-            </owl:Class>
-        </owl:equivalentClass>
-        <rdfs:comment xml:lang="fr">Vol dont le statut est « Retardé ».</rdfs:comment>
+        <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <rdfs:comment xml:lang="fr">Vol dont les aéroports de départ et d&apos;arrivée sont situés dans le même pays.</rdfs:comment>
     </owl:Class>
     
 
@@ -909,7 +1134,7 @@
     <!-- http://dbpedia.org/resource/Ahmed_Ben_Bella_Airport -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Ahmed_Ben_Bella_Airport">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#ORN"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
     </owl:NamedIndividual>
     
 
@@ -917,7 +1142,7 @@
     <!-- http://dbpedia.org/resource/Air_Algérie -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Air_Algérie">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#AirAlgerie"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
     </owl:NamedIndividual>
     
 
@@ -925,7 +1150,7 @@
     <!-- http://dbpedia.org/resource/Algeria -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Algeria">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#Algerie"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
     </owl:NamedIndividual>
     
 
@@ -933,7 +1158,7 @@
     <!-- http://dbpedia.org/resource/Charles_de_Gaulle_Airport -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Charles_de_Gaulle_Airport">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#CDG"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
     </owl:NamedIndividual>
     
 
@@ -941,7 +1166,7 @@
     <!-- http://dbpedia.org/resource/France -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/France">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#France"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
     </owl:NamedIndividual>
     
 
@@ -949,255 +1174,329 @@
     <!-- http://dbpedia.org/resource/Houari_Boumediene_Airport -->
 
     <owl:NamedIndividual rdf:about="http://dbpedia.org/resource/Houari_Boumediene_Airport">
-        <owl:sameAs rdf:resource="http://example.org/ontologies/aeroport#ALG"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#ALG -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#ALG">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ALG</codeIATA>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport international d&apos;Alger – Houari Boumediene</nom>
-        <estSitueDans rdf:resource="http://example.org/ontologies/aeroport#Algerie"/>
-        <aTerminal rdf:resource="http://example.org/ontologies/aeroport#Terminal_ALG1"/>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q623452"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Agent_Samira -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Agent_Samira">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#AgentEnregistrement"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samira Amrani</nom>
-        <travaillePour rdf:resource="http://example.org/ontologies/aeroport#AirAlgerie"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#AirAlgerie -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#AirAlgerie">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH</codeIATA>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Air Algérie</nom>
-        <opere rdf:resource="http://example.org/ontologies/aeroport#Vol_AH1000"/>
-        <opere rdf:resource="http://example.org/ontologies/aeroport#Vol_AH6000"/>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q406764"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Algerie -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Algerie">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérie</nom>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q262"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Annule -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Annule">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Atterri -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Atterri">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Avion_01 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Avion_01">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Avion"/>
-        <capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">160</capacite>
-        <immatriculation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7T-AAA</immatriculation>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Bagage_001 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Bagage_001">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Bagage"/>
-        <poids rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.5</poids>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Billet_001 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Billet_001">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Billet"/>
-        <numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B-0001</numeroBillet>
-        <concerneVol rdf:resource="http://example.org/ontologies/aeroport#Vol_AH1000"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#CDG -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#CDG">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport Paris-Charles-de-Gaulle</nom>
-        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CDG</codeIATA>
-        <estSitueDans rdf:resource="http://example.org/ontologies/aeroport#France"/>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q46280"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#France -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#France">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Pays"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">France</nom>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q142"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#ORN -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#ORN">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Aeroport"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport d&apos;Oran – Ahmed Ben Bella</nom>
-        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ORN</codeIATA>
-        <estSitueDans rdf:resource="http://example.org/ontologies/aeroport#Algerie"/>
-        <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q637028"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Passager_Karim -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Passager_Karim">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Passager"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karim Benali</nom>
-        <numeroPasseport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P0000001</numeroPasseport>
-        <possedeBagage rdf:resource="http://example.org/ontologies/aeroport#Bagage_001"/>
-        <possedeBillet rdf:resource="http://example.org/ontologies/aeroport#Billet_001"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Pilote_Yacine -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Pilote_Yacine">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Pilote"/>
-        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yacine Haddad</nom>
-        <travaillePour rdf:resource="http://example.org/ontologies/aeroport#AirAlgerie"/>
-        <pilote rdf:resource="http://example.org/ontologies/aeroport#Vol_AH1000"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Porte_A1 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Porte_A1">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-        <numeroPorte rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A1</numeroPorte>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Programme -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Programme">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Retarde -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Retarde">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#StatutVol"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Terminal_ALG1 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Terminal_ALG1">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Terminal"/>
-        <aPorte rdf:resource="http://example.org/ontologies/aeroport#Porte_A1"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Vol_AH1000 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Vol_AH1000">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</dateHeureDepart>
-        <numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH1000</numeroVol>
-        <aPourAeroportDepart rdf:resource="http://example.org/ontologies/aeroport#ALG"/>
-        <effectuePar rdf:resource="http://example.org/ontologies/aeroport#Avion_01"/>
-        <aPourAeroportArrivee rdf:resource="http://example.org/ontologies/aeroport#CDG"/>
-        <partDe rdf:resource="http://example.org/ontologies/aeroport#Porte_A1"/>
-        <aPourStatut rdf:resource="http://example.org/ontologies/aeroport#Retarde"/>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://example.org/ontologies/aeroport#Vol_AH6000 -->
-
-    <owl:NamedIndividual rdf:about="http://example.org/ontologies/aeroport#Vol_AH6000">
-        <rdf:type rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-        <dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</dateHeureDepart>
-        <numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH6000</numeroVol>
-        <aPourAeroportDepart rdf:resource="http://example.org/ontologies/aeroport#ALG"/>
-        <aPourAeroportArrivee rdf:resource="http://example.org/ontologies/aeroport#ORN"/>
-        <partDe rdf:resource="http://example.org/ontologies/aeroport#Porte_A1"/>
-        <aPourStatut rdf:resource="http://example.org/ontologies/aeroport#Programme"/>
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
     </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q142 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q142"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q142">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q262 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q262"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q262">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q406764 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q406764"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q406764">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q46280 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q46280"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q46280">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+    </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q623452 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q623452"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q623452">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    </owl:NamedIndividual>
     
 
 
     <!-- http://www.wikidata.org/entity/Q637028 -->
 
-    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q637028"/>
+    <owl:NamedIndividual rdf:about="http://www.wikidata.org/entity/Q637028">
+        <owl:sameAs rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ALG</codeIATA>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport international d&apos;Alger – Houari Boumediene</nom>
+        <estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+        <aTerminal rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal_ALG1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Samira -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Samira">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+        <matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EMP-002</matricule>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samira Amrani</nom>
+        <travaillePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+        <enregistre rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+        <enregistre rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH</codeIATA>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Air Algérie</nom>
+        <opere rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000"/>
+        <opere rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH6000"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alger</nom>
+        <estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérie</nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Atterri -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Atterri">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_01 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_01">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+        <capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#positiveInteger">160</capacite>
+        <immatriculation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7T-AAA</immatriculation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+        <poids rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.5</poids>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B-0001</numeroBillet>
+        <classeVoyage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</classeVoyage>
+        <concerneVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+        <classeVoyage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</classeVoyage>
+        <numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B-0002</numeroBillet>
+        <concerneVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH6000"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport Paris-Charles-de-Gaulle</nom>
+        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CDG</codeIATA>
+        <estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#France -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#France">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">France</nom>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Hotesse_Lina -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Hotesse_Lina">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+        <matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EMP-003</matricule>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lina Saidi</nom>
+        <travaillePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+        <assureServiceCabine rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport d&apos;Oran – Ahmed Ben Bella</nom>
+        <codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ORN</codeIATA>
+        <estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oran</nom>
+        <estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paris</nom>
+        <estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Manal BOUSSAD</nom>
+        <numeroPasseport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P0000001</numeroPasseport>
+        <possedeBagage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+        <possedeBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Melissa MEZIANI</nom>
+        <possedeBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Yacine -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Yacine">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+        <matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EMP-001</matricule>
+        <nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yacine Haddad</nom>
+        <travaillePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+        <pilote rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+        <numeroPorte rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A1</numeroPorte>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal_ALG1 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal_ALG1">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+        <aPorte rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</dateHeureDepart>
+        <numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH1000</numeroVol>
+        <aPourAeroportDepart rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+        <effectuePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_01"/>
+        <aPourAeroportArrivee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+        <partDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+        <aPourStatut rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH6000 -->
+
+    <owl:NamedIndividual rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH6000">
+        <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        <dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</dateHeureDepart>
+        <numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH6000</numeroVol>
+        <aPourAeroportDepart rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+        <aPourStatut rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+        <aPourAeroportArrivee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+        <partDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    </owl:NamedIndividual>
     
 
 
@@ -1212,49 +1511,64 @@
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
         <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Aeroport"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#PorteEmbarquement"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Terminal"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
         </owl:members>
     </rdf:Description>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
         <owl:distinctMembers rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#ALG"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Agent_Samira"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#AirAlgerie"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Algerie"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Annule"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Atterri"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Avion_01"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Bagage_001"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Billet_001"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#CDG"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#France"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#ORN"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Passager_Karim"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Pilote_Yacine"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Porte_A1"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Programme"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Retarde"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Terminal_ALG1"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Vol_AH1000"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Vol_AH6000"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Samira"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Atterri"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_01"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Hotesse_Lina"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Yacine"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal_ALG1"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1000"/>
+            <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH6000"/>
         </owl:distinctMembers>
-    </rdf:Description>
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-        <owl:members rdf:parseType="Collection">
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Avion"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Bagage"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Billet"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#CompagnieAerienne"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Infrastructure"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Pays"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Personne"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#StatutVol"/>
-            <rdf:Description rdf:about="http://example.org/ontologies/aeroport#Vol"/>
-        </owl:members>
     </rdf:Description>
     
 
@@ -1267,24 +1581,6 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-    <rdf:Description rdf:about="urn:swrl:var#v">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="urn:swrl:var#a2">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="urn:swrl:var#a1">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="urn:swrl:var#p">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="urn:swrl:var#p1">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="urn:swrl:var#p2">
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
-    </rdf:Description>
     <rdf:Description rdf:about="urn:swrl:var#v1">
         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
     </rdf:Description>
@@ -1297,74 +1593,39 @@
     <rdf:Description rdf:about="urn:swrl:var#h">
         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
     </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#v">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#a2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#a1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#vil1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#vil2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#c1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#c2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#p1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#p2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
         <rdfs:label>R1_VolNational</rdfs:label>
-        <swrl:body>
-            <rdf:Description>
-                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                <rdf:rest>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                        <rdf:rest>
-                            <rdf:Description>
-                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                                <rdf:rest>
-                                    <rdf:Description>
-                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                                        <rdf:first>
-                                            <rdf:Description>
-                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
-                                                <swrl:argument1 rdf:resource="urn:swrl:var#a1"/>
-                                                <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
-                                            </rdf:Description>
-                                        </rdf:first>
-                                        <rdf:rest>
-                                            <rdf:Description>
-                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-                                                <rdf:first>
-                                                    <rdf:Description>
-                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
-                                                        <swrl:argument1 rdf:resource="urn:swrl:var#a2"/>
-                                                        <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
-                                                    </rdf:Description>
-                                                </rdf:first>
-                                            </rdf:Description>
-                                        </rdf:rest>
-                                    </rdf:Description>
-                                </rdf:rest>
-                                <rdf:first>
-                                    <rdf:Description>
-                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportDepart"/>
-                                        <swrl:argument2 rdf:resource="urn:swrl:var#a1"/>
-                                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                                    </rdf:Description>
-                                </rdf:first>
-                            </rdf:Description>
-                        </rdf:rest>
-                        <rdf:first>
-                            <rdf:Description>
-                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportArrivee"/>
-                                <swrl:argument2 rdf:resource="urn:swrl:var#a2"/>
-                                <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                            </rdf:Description>
-                        </rdf:first>
-                    </rdf:Description>
-                </rdf:rest>
-                <rdf:first>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                    </rdf:Description>
-                </rdf:first>
-            </rdf:Description>
-        </swrl:body>
         <swrl:head>
             <rdf:Description>
                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
@@ -1372,34 +1633,45 @@
                 <rdf:first>
                     <rdf:Description>
                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#VolNational"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
                         <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
                     </rdf:Description>
                 </rdf:first>
             </rdf:Description>
         </swrl:head>
-    </rdf:Description>
-    <rdf:Description>
-        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
-        <rdfs:label>R2_VolInternational</rdfs:label>
         <swrl:body>
             <rdf:Description>
                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
+                    </rdf:Description>
+                </rdf:first>
                 <rdf:rest>
                     <rdf:Description>
                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
                         <rdf:rest>
                             <rdf:Description>
                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl:var#a1"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
+                                    </rdf:Description>
+                                </rdf:first>
                                 <rdf:rest>
                                     <rdf:Description>
                                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
                                         <rdf:first>
                                             <rdf:Description>
                                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
-                                                <swrl:argument1 rdf:resource="urn:swrl:var#a1"/>
-                                                <swrl:argument2 rdf:resource="urn:swrl:var#p1"/>
+                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+                                                <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
+                                                <swrl:argument1 rdf:resource="urn:swrl:var#vil1"/>
                                             </rdf:Description>
                                         </rdf:first>
                                         <rdf:rest>
@@ -1408,20 +1680,34 @@
                                                 <rdf:first>
                                                     <rdf:Description>
                                                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#estSitueDans"/>
-                                                        <swrl:argument1 rdf:resource="urn:swrl:var#a2"/>
-                                                        <swrl:argument2 rdf:resource="urn:swrl:var#p2"/>
+                                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+                                                        <swrl:argument2 rdf:resource="urn:swrl:var#p"/>
+                                                        <swrl:argument1 rdf:resource="urn:swrl:var#vil2"/>
                                                     </rdf:Description>
                                                 </rdf:first>
                                                 <rdf:rest>
                                                     <rdf:Description>
                                                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+                                                                        <swrl:argument1 rdf:resource="urn:swrl:var#a2"/>
+                                                                        <swrl:argument2 rdf:resource="urn:swrl:var#vil2"/>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
                                                         <rdf:first>
                                                             <rdf:Description>
-                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
-                                                                <swrl:argument1 rdf:resource="urn:swrl:var#p1"/>
-                                                                <swrl:argument2 rdf:resource="urn:swrl:var#p2"/>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+                                                                <swrl:argument1 rdf:resource="urn:swrl:var#a1"/>
+                                                                <swrl:argument2 rdf:resource="urn:swrl:var#vil1"/>
                                                             </rdf:Description>
                                                         </rdf:first>
                                                     </rdf:Description>
@@ -1430,62 +1716,33 @@
                                         </rdf:rest>
                                     </rdf:Description>
                                 </rdf:rest>
-                                <rdf:first>
-                                    <rdf:Description>
-                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportDepart"/>
-                                        <swrl:argument2 rdf:resource="urn:swrl:var#a1"/>
-                                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                                    </rdf:Description>
-                                </rdf:first>
                             </rdf:Description>
                         </rdf:rest>
                         <rdf:first>
                             <rdf:Description>
                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#aPourAeroportArrivee"/>
+                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee"/>
                                 <swrl:argument2 rdf:resource="urn:swrl:var#a2"/>
                                 <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
                             </rdf:Description>
                         </rdf:first>
                     </rdf:Description>
                 </rdf:rest>
-                <rdf:first>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                    </rdf:Description>
-                </rdf:first>
             </rdf:Description>
         </swrl:body>
-        <swrl:head>
-            <rdf:Description>
-                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-                <rdf:first>
-                    <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#VolInternational"/>
-                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
-                    </rdf:Description>
-                </rdf:first>
-            </rdf:Description>
-        </swrl:head>
     </rdf:Description>
     <rdf:Description>
         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
-        <rdfs:label>R3_ConflitPorte</rdfs:label>
+        <rdfs:label>R2_VolInternational</rdfs:label>
         <swrl:head>
             <rdf:Description>
                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
                 <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
                 <rdf:first>
                     <rdf:Description>
-                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#enConflitAvec"/>
-                        <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
-                        <swrl:argument2 rdf:resource="urn:swrl:var#v2"/>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
                     </rdf:Description>
                 </rdf:first>
             </rdf:Description>
@@ -1496,20 +1753,201 @@
                 <rdf:rest>
                     <rdf:Description>
                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+                                                                <swrl:argument1 rdf:resource="urn:swrl:var#a1"/>
+                                                                <swrl:argument2 rdf:resource="urn:swrl:var#vil1"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                <rdf:first>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+                                                                        <swrl:argument1 rdf:resource="urn:swrl:var#a2"/>
+                                                                        <swrl:argument2 rdf:resource="urn:swrl:var#vil2"/>
+                                                                    </rdf:Description>
+                                                                </rdf:first>
+                                                                <rdf:rest>
+                                                                    <rdf:Description>
+                                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                                        <rdf:first>
+                                                                            <rdf:Description>
+                                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                                                <swrl:argument1 rdf:resource="urn:swrl:var#p1"/>
+                                                                                <swrl:argument2 rdf:resource="urn:swrl:var#p2"/>
+                                                                            </rdf:Description>
+                                                                        </rdf:first>
+                                                                    </rdf:Description>
+                                                                </rdf:rest>
+                                                            </rdf:Description>
+                                                        </rdf:rest>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+                                                        <swrl:argument2 rdf:resource="urn:swrl:var#p2"/>
+                                                        <swrl:argument1 rdf:resource="urn:swrl:var#vil2"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+                                                <swrl:argument2 rdf:resource="urn:swrl:var#p1"/>
+                                                <swrl:argument1 rdf:resource="urn:swrl:var#vil1"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                    </rdf:Description>
+                                </rdf:rest>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportDepart"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl:var#a1"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                            </rdf:Description>
+                        </rdf:rest>
                         <rdf:first>
                             <rdf:Description>
-                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                                <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
-                                <swrl:argument1 rdf:resource="urn:swrl:var#v2"/>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroportArrivee"/>
+                                <swrl:argument2 rdf:resource="urn:swrl:var#a2"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
                             </rdf:Description>
                         </rdf:first>
+                    </rdf:Description>
+                </rdf:rest>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
+                    </rdf:Description>
+                </rdf:first>
+            </rdf:Description>
+        </swrl:body>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <rdfs:label>R4_PiloteCompagnie</rdfs:label>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                    </rdf:Description>
+                </rdf:first>
+            </rdf:Description>
+        </swrl:head>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
                         <rdf:rest>
                             <rdf:Description>
                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
                                 <rdf:first>
                                     <rdf:Description>
                                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#partDe"/>
+                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilote"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl:var#v"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#travaillePour"/>
+                                                <swrl:argument2 rdf:resource="urn:swrl:var#c2"/>
+                                                <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                        <swrl:argument1 rdf:resource="urn:swrl:var#c1"/>
+                                                        <swrl:argument2 rdf:resource="urn:swrl:var#c2"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estOperePar"/>
+                                <swrl:argument2 rdf:resource="urn:swrl:var#c1"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#v"/>
+                            </rdf:Description>
+                        </rdf:first>
+                    </rdf:Description>
+                </rdf:rest>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#p"/>
+                    </rdf:Description>
+                </rdf:first>
+            </rdf:Description>
+        </swrl:body>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <rdfs:label>R3_ConflitPorte</rdfs:label>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe"/>
                                         <swrl:argument2 rdf:resource="urn:swrl:var#g"/>
                                         <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
                                     </rdf:Description>
@@ -1520,17 +1958,17 @@
                                         <rdf:rest>
                                             <rdf:Description>
                                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
-                                                <rdf:first>
-                                                    <rdf:Description>
-                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
-                                                        <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#dateHeureDepart"/>
-                                                        <swrl:argument2 rdf:resource="urn:swrl:var#h"/>
-                                                        <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
-                                                    </rdf:Description>
-                                                </rdf:first>
                                                 <rdf:rest>
                                                     <rdf:Description>
                                                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+                                                                <swrl:argument2 rdf:resource="urn:swrl:var#h"/>
+                                                                <swrl:argument1 rdf:resource="urn:swrl:var#v2"/>
+                                                            </rdf:Description>
+                                                        </rdf:first>
                                                         <rdf:rest>
                                                             <rdf:Description>
                                                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
@@ -1544,22 +1982,22 @@
                                                                 </rdf:first>
                                                             </rdf:Description>
                                                         </rdf:rest>
-                                                        <rdf:first>
-                                                            <rdf:Description>
-                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
-                                                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#dateHeureDepart"/>
-                                                                <swrl:argument2 rdf:resource="urn:swrl:var#h"/>
-                                                                <swrl:argument1 rdf:resource="urn:swrl:var#v2"/>
-                                                            </rdf:Description>
-                                                        </rdf:first>
                                                     </rdf:Description>
                                                 </rdf:rest>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+                                                        <swrl:argument2 rdf:resource="urn:swrl:var#h"/>
+                                                        <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
                                             </rdf:Description>
                                         </rdf:rest>
                                         <rdf:first>
                                             <rdf:Description>
                                                 <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
-                                                <swrl:propertyPredicate rdf:resource="http://example.org/ontologies/aeroport#partDe"/>
+                                                <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#partDe"/>
                                                 <swrl:argument2 rdf:resource="urn:swrl:var#g"/>
                                                 <swrl:argument1 rdf:resource="urn:swrl:var#v2"/>
                                             </rdf:Description>
@@ -1568,17 +2006,38 @@
                                 </rdf:rest>
                             </rdf:Description>
                         </rdf:rest>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#v2"/>
+                            </rdf:Description>
+                        </rdf:first>
                     </rdf:Description>
                 </rdf:rest>
                 <rdf:first>
                     <rdf:Description>
                         <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
-                        <swrl:classPredicate rdf:resource="http://example.org/ontologies/aeroport#Vol"/>
+                        <swrl:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
                         <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
                     </rdf:Description>
                 </rdf:first>
             </rdf:Description>
         </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#v1"/>
+                        <swrl:argument2 rdf:resource="urn:swrl:var#v2"/>
+                    </rdf:Description>
+                </rdf:first>
+            </rdf:Description>
+        </swrl:head>
     </rdf:Description>
 </rdf:RDF>
 
