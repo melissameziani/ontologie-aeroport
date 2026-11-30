@@ -1,0 +1,2267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:aero="https://melissameziani.github.io/ontologie-aeroport/aeroport#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:ns1="http://www.w3.org/2003/11/swrl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:nodeID="N13dc10184f76482ea317d16b4b9d9ef7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportArrivee"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0897a91bec2c4d33b7434bdab4595228">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date et heure de départ</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="Nc62f35927fd04db29fbeee5de29c9907"/>
+    <owl:equivalentClass rdf:resource="http://dbpedia.org/ontology/Country"/>
+    <rdfs:label xml:lang="fr">Pays</rdfs:label>
+    <rdfs:comment xml:lang="fr">Territoire souverain où se situent des villes, d'où viennent les compagnies et dont les personnes ont la nationalité.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N49353a5b5272444d89b73e7f01f63130"/>
+    <owl:equivalentClass rdf:resource="http://dbpedia.org/ontology/City"/>
+    <rdfs:label xml:lang="fr">Ville</rdfs:label>
+    <rdfs:comment xml:lang="fr">Agglomération où se trouve un aéroport, située dans un pays.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benali</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yacine</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-P-001</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-DZ-0457</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/City"/>
+    <aero:estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    <aero:nomVille rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paris</aero:nomVille>
+    <aero:aPourAeroport rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58d8187da5174984a5af177fdd99ac0c">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:rest rdf:nodeID="N78f21ad4e6584ff2930c5423ffd6b333"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N10cbc4367d2f4336b8e1c7a2bf8dff65">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilotePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <rdfs:subPropertyOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourEquipage"/>
+    <rdfs:label xml:lang="fr">piloté par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Country"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:nomPays rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algérie</aero:nomPays>
+    <aero:codeISO rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DZ</aero:codeISO>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali"/>
+    <aero:estPaysOrigineDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:aPourVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+    <aero:aPourVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6de0a2875b3b41a18c6c0d05518d7ddc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilotePar"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pl"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec8bb84b72d94743a758254f0f427eb3">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Istanbul"/>
+    <rdf:rest rdf:nodeID="N79608fa100b44518a714c0667aceb4cc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
+    <aero:aeroportDepart rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:aeroportArrivee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+    <aero:operePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:utiliseAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH01"/>
+    <aero:porteAttribuee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    <aero:aPourStatut rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad"/>
+    <aero:aPourPassager rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+    <aero:numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH1020</aero:numeroVol>
+    <aero:dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T08:00:00</aero:dateHeureDepart>
+    <aero:dateHeureArrivee rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T09:00:00</aero:dateHeureArrivee>
+    <aero:retardMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</aero:retardMinutes>
+    <aero:aPourBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6618870725e34361ac474bf88811c4d4">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdf:rest rdf:nodeID="N9f0804541ebc43ecb7bd034ee8c4634e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:label xml:lang="fr">Vol international</rdfs:label>
+    <rdfs:comment xml:lang="fr">Vol dont les aéroports de départ et d'arrivée sont situés dans deux pays différents.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6229a7dd59243abbd74373c46e3e0e1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut"/>
+    <owl:hasValue rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N60c78875f5ff452d9db7d0f33b42522d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#poids">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="fr">poids (kg)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N99f8eb8cf9fb4e31811b260c2e76416c">
+    <rdf:first rdf:nodeID="N4a09cc42339f4bdfb5942fc2284c476f"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+    <aero:aeroportDepart rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:aeroportArrivee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+    <aero:operePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:utiliseAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH02"/>
+    <aero:porteAttribuee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi"/>
+    <aero:aPourHotesseSteward rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis"/>
+    <aero:enConflitAvec rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:aPourStatut rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+    <aero:aPourPassager rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+    <aero:numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH1006</aero:numeroVol>
+    <aero:dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</aero:dateHeureDepart>
+    <aero:dateHeureArrivee rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T13:00:00</aero:dateHeureArrivee>
+    <aero:retardMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</aero:retardMinutes>
+    <aero:aPourBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001"/>
+    <aero:transporteBagage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#employePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdfs:label xml:lang="fr">employé par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airline"/>
+    <aero:paysOrigine rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:nomCompagnie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Turkish Airlines</aero:nomCompagnie>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK</aero:codeIATA>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz"/>
+    <aero:opere rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:possedeAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_TK01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:subClassOf rdf:nodeID="Nc3e0692826c14ce38c20d5ba92fac59a"/>
+    <rdfs:subClassOf rdf:nodeID="N5c0ec2bf9e5c4ac4b0e6bf6904ddc56d"/>
+    <rdfs:label xml:lang="fr">Pilote</rdfs:label>
+    <rdfs:comment xml:lang="fr">Employé chargé de piloter l'avion pendant un vol.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <rdfs:label xml:lang="fr">a pour statut</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98b0447a649447ae9f49f0773ba7ccbf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#voyageSur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <owl:propertyChainAxiom rdf:nodeID="N6433cd10894545e79a4c7e8d254314dc"/>
+    <rdfs:label xml:lang="fr">voyage sur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac002ea211944dc49352b70573c64a46">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <rdf:rest rdf:nodeID="N4fb64d5d7bde47f49aa786176682e245"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdfs:subClassOf rdf:nodeID="N0897a91bec2c4d33b7434bdab4595228"/>
+    <rdfs:subClassOf rdf:nodeID="N02c38a8f38894ee5a5f34d4b4c0c152f"/>
+    <owl:equivalentClass rdf:resource="http://dbpedia.org/ontology/Airport"/>
+    <rdfs:label xml:lang="fr">Aéroport</rdfs:label>
+    <rdfs:comment xml:lang="fr">Infrastructure où les avions décollent et atterrissent, identifiée par un code IATA et un code OACI.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airport"/>
+    <aero:estDansVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+    <aero:nomAeroport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport d'Oran Ahmed Ben Bella</aero:nomAeroport>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ORN</aero:codeIATA>
+    <aero:codeOACI rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DAOO</aero:codeOACI>
+    <aero:estAeroportArriveeDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N782672d0c27b40408a8366281ebbddba">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <aero:appartientACompagnie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:immatriculation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7T-XAA</aero:immatriculation>
+    <aero:modele rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Boeing 737-800</aero:modele>
+    <aero:capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">162</aero:capacite>
+    <aero:estUtilisePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbbd81b0abbbb4ce4a5aec07aec90fc88">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <rdf:rest rdf:nodeID="Ndebf8d7293d544aca3753705a3abf8ac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportArrivee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdfs:label xml:lang="fr">aéroport d'arrivée</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportDepartDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportDepart"/>
+    <rdfs:label xml:lang="fr">est l'aéroport de départ de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaya</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emre</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK-P-101</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-TR-1120</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N44dd21ddde414be78ca335603b2c08db">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <ns1:body rdf:nodeID="N902c4a2db71c4de58160f99aa602d3ae"/>
+    <ns1:head rdf:nodeID="Nad8d65ce82474ad1a1145a1c854c25a6"/>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R4 - Conflit de porte</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N41789eee16b14ce6808de9e02b157c0a">
+    <rdf:first rdf:nodeID="N228c96dfe7214a47a6c2cf65eb28e74b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <owl:disjointWith rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+    <rdfs:label xml:lang="fr">Vol national</rdfs:label>
+    <rdfs:comment xml:lang="fr">Vol dont les aéroports de départ et d'arrivée sont situés dans le même pays.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3c826f7d18b047cc9aea43beece44d26">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#porteAttribuee"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#g"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:travailleA rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ozturk</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deniz</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK-A-231</aero:matricule>
+    <aero:aEnregistre rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_002"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8d91058e1a7644e8bd56c92eed31ce20">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:rest rdf:nodeID="N49b64091b0624cfe8b39246682a62715"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80b18e8c4fb7437aa6f98c822c822533">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+    <rdf:rest rdf:nodeID="Na9118b30862f48c8bf34e751834d4e46"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#emploie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#employePar"/>
+    <rdfs:label xml:lang="fr">emploie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N215edcf40c9c4038aa5cf203cd86300f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#operePar"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N66bc567469744feab60f2d238d82754b"/>
+    <rdfs:subClassOf rdf:nodeID="N209d4dcd37ef42bea8c3e17199424863"/>
+    <owl:equivalentClass rdf:resource="http://dbpedia.org/ontology/Airline"/>
+    <rdfs:label xml:lang="fr">Compagnie aérienne</rdfs:label>
+    <rdfs:comment xml:lang="fr">Entreprise qui exploite des avions, emploie du personnel et opère des vols.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a7122a13bd34f8e82606f11d6811957">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+    <rdf:rest rdf:nodeID="Neae69c008c464678a2e079fb99637d89"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#assureVol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilotePar"/>
+    <rdfs:label xml:lang="fr">assure le vol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02c38a8f38894ee5a5f34d4b4c0c152f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeIATA"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7e0375c85764f43a6a648055fa3f6b8">
+    <rdf:first rdf:nodeID="N5ade33bfc0db41019070719ecb02c9f3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yilmaz</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Can</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK-C-221</aero:matricule>
+    <aero:sertSurVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:faitPartieEquipageDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:possedeBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002"/>
+    <aero:voyageSur rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meziani</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Melissa</aero:prenom>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdfs:subClassOf rdf:nodeID="Nac9255d5af7b4689b7acc56d322587f3"/>
+    <rdfs:subClassOf rdf:nodeID="Nb55bb80a918b452c8ba3bf1241a3710b"/>
+    <rdfs:label xml:lang="fr">Employé</rdfs:label>
+    <rdfs:comment xml:lang="fr">Personne qui travaille pour une compagnie aérienne, identifiée par un matricule.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPasseport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro de passeport</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3286105afb3e4062aae139e6402e6b56">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N528f2b104b134ca4a3bd7d459380d3da">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#travailleA"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N280bb6bb4ae9489799059a25488a60f7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportArrivee"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N790f790742d34e1e96784540eb3f9e66">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7596427b1e624806af895f882f2d7051">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#h"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/Airline">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airport"/>
+    <aero:estDansVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:nomAeroport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport d'Alger Houari-Boumediene</aero:nomAeroport>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ALG</aero:codeIATA>
+    <aero:codeOACI rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DAAG</aero:codeOACI>
+    <aero:estAeroportDepartDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:estAeroportDepartDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:estAeroportDepartDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6778897661e24fdc86757acedd1125e2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#capacite"/>
+    <owl:someValuesFrom rdf:nodeID="N641b388a56b6408c888ba50e28e19581"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1382c5502b98477eb53057502d31960f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+    <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb55bb80a918b452c8ba3bf1241a3710b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#employePar"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3bdf5f954414499a90d74e294f227171">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#porteAttribuee"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#g"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N209d4dcd37ef42bea8c3e17199424863">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeIATA"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd86602de59344e0cb0eb99948bbd71f3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
+    <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5a189bbe1b64209ac824b4180cf2d9a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique"/>
+    <aero:concerneVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+    <aero:numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TKT-2026-002</aero:numeroBillet>
+    <aero:classeVoyage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</aero:classeVoyage>
+    <aero:estDetenuPar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:label xml:lang="fr">concerne le vol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH02">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <aero:appartientACompagnie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:immatriculation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7T-XAB</aero:immatriculation>
+    <aero:modele rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Airbus A330-200</aero:modele>
+    <aero:capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">265</aero:capacite>
+    <aero:estUtilisePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <aero:enregistreSur rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:enregistrePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk"/>
+    <aero:numeroEtiquette rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK-783245</aero:numeroEtiquette>
+    <aero:poids rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18.0</aero:poids>
+    <aero:appartientAPassager rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroPorte">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro de porte</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6595f8f9e22741fead3c46c89457c3a5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#h"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4a09cc42339f4bdfb5942fc2284c476f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#retardMinutes"/>
+    <owl:someValuesFrom rdf:nodeID="N6abb01937b1246dc92657a36b8bbbfe3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#sertSurVol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourHotesseSteward"/>
+    <rdfs:subPropertyOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#faitPartieEquipageDe"/>
+    <rdfs:label xml:lang="fr">sert sur le vol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc2ffab4d5ca34faeb4fd79cd23612258">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdf:rest rdf:nodeID="N769430de47b440d7b5023249b2da0fd6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N46e4f7384a464a709a6158762875f4a8"/>
+    <rdfs:subClassOf rdf:nodeID="N13dc10184f76482ea317d16b4b9d9ef7"/>
+    <rdfs:subClassOf rdf:nodeID="N215edcf40c9c4038aa5cf203cd86300f"/>
+    <rdfs:subClassOf rdf:nodeID="Ne567565b3e3f496b8235e18a035a4f06"/>
+    <rdfs:subClassOf rdf:nodeID="Necd24265aaf7435d94fa3774f756c58d"/>
+    <rdfs:subClassOf rdf:nodeID="N873472a1fb934b5faf540e634f17952c"/>
+    <rdfs:subClassOf rdf:nodeID="N19b6e1b7bbbc4a508829c8002de2d258"/>
+    <rdfs:subClassOf rdf:nodeID="Nb235b8eb253a4f59978001c3da34c89b"/>
+    <rdfs:label xml:lang="fr">Vol</rdfs:label>
+    <rdfs:comment xml:lang="fr">Déplacement aérien identifié par un numéro, entre un aéroport de départ et un aéroport d'arrivée, à une date donnée.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65cc87d5756b499cbda7f68318452c01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:oneOf rdf:nodeID="Ndd93e05762c744d59f392fc56cfd05f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncbc28a8a8dca4687b7491c46c3fc5dde">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <rdf:rest rdf:nodeID="N588a9cfd51514cac9459f205770e962e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c443fedb9204ba0aad60581c7f778b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientACompagnie"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/City"/>
+    <aero:estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nomVille rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oran</aero:nomVille>
+    <aero:aPourAeroport rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estAttribueeA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#porteAttribuee"/>
+    <rdfs:label xml:lang="fr">est attribuée à</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires"/>
+    <aero:concerneVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TKT-2026-003</aero:numeroBillet>
+    <aero:classeVoyage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</aero:classeVoyage>
+    <aero:estDetenuPar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#IST">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airport"/>
+    <aero:estDansVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Istanbul"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Istanbul"/>
+    <aero:nomAeroport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport d'Istanbul</aero:nomAeroport>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IST</aero:codeIATA>
+    <aero:codeOACI rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LTFM</aero:codeOACI>
+    <aero:estAeroportArriveeDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#France">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Country"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+    <aero:nomPays rdf:datatype="http://www.w3.org/2001/XMLSchema#string">France</aero:nomPays>
+    <aero:codeISO rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FR</aero:codeISO>
+    <aero:estPaysOrigineDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirFrance"/>
+    <aero:aPourVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demir</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elif</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK-P-102</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-TR-1187</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1719f2b5c24450bac0e4500fb6c1adb">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourHotesseSteward">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+    <rdfs:subPropertyOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourEquipage"/>
+    <rdfs:label xml:lang="fr">a pour hôtesse/steward</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:possedeBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_003"/>
+    <aero:possedeBagage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_002"/>
+    <aero:voyageSur rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ouali</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amine</aero:prenom>
+    <aero:numeroPasseport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A87654321</aero:numeroPasseport>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeOACI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">code OACI</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:nomTerminal rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Terminal 1</aero:nomTerminal>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourRessortissant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#nationalite"/>
+    <rdfs:label xml:lang="fr">a pour ressortissant</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroBillet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro de billet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ff06d84b0584c2497d23364034d55bd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <ns1:body rdf:nodeID="Nfe22503e25e74d9ea767038d675d17d9"/>
+    <ns1:head rdf:nodeID="Na3abfc66c69f45a1ba58d305e2dab9d6"/>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R5 - Conflit de pilote</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:subClassOf rdf:nodeID="N6237020717db4c0dbc0801b1b54d40f3"/>
+    <rdfs:label xml:lang="fr">Hôtesse / Steward</rdfs:label>
+    <rdfs:comment xml:lang="fr">Employé chargé, à bord, de la sécurité et du service des passagers (personnel navigant commercial).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b286493566f419a8565e92cb04551ad">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali"/>
+    <rdf:rest rdf:nodeID="Ndb8c22d810c94e5ea58a0fc7211e4fe8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N4c443fedb9204ba0aad60581c7f778b9"/>
+    <rdfs:subClassOf rdf:nodeID="N6778897661e24fdc86757acedd1125e2"/>
+    <rdfs:label xml:lang="fr">Avion</rdfs:label>
+    <rdfs:comment xml:lang="fr">Appareil appartenant à une compagnie aérienne et utilisé pour effectuer des vols.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <aero:estStatutDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDetenuPar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
+    <rdfs:label xml:lang="fr">est détenu par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N617aa6f2a12f4f70ae1a12888fee817c"/>
+    <rdfs:subClassOf rdf:nodeID="N242766dcefab4741910402adb8b301ea"/>
+    <rdfs:subClassOf rdf:nodeID="N0d54da460141418fa5354516ffcfaec6"/>
+    <rdfs:label xml:lang="fr">Billet</rdfs:label>
+    <rdfs:comment xml:lang="fr">Titre de transport qui donne à un passager le droit de voyager sur un vol précis.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc00e85c175154bf79a9d8cde6daafdef">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+    <rdf:rest rdf:nodeID="N046f8099277944318e646806c478d0d5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcb01878cd784bcb9da127401abbff9c">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Melissa"/>
+    <rdf:rest rdf:nodeID="N13551fedfce342f185c7b5155ee3defb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2617ba01d06446cb9d61ab696c1bd99">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lounis</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sonia</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-C-021</aero:matricule>
+    <aero:sertSurVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:faitPartieEquipageDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad8d65ce82474ad1a1145a1c854c25a6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N6dd4fa21f9024f90a91f40d7068e47bf"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdfs:label xml:lang="fr">possède le billet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Necd24265aaf7435d94fa3774f756c58d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilotePar"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf79b1b73b5dd4465af4133a4d7efb0a1">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    <rdf:rest rdf:nodeID="Na311a556de314f3f9d77aa80ecc9c7df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Istanbul">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/City"/>
+    <aero:estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <aero:nomVille rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Istanbul</aero:nomVille>
+    <aero:aPourAeroport rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#IST"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <owl:disjointWith rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires"/>
+    <owl:equivalentClass rdf:nodeID="N83ba006db80d4c7d84a3a5af5f8e146a"/>
+    <rdfs:label xml:lang="fr">Billet économique</rdfs:label>
+    <rdfs:comment xml:lang="fr">Billet dont la classe de voyage est « Economique ».</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#utiliseAvion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdfs:label xml:lang="fr">utilise l'avion</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndebf8d7293d544aca3753705a3abf8ac">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <rdf:rest rdf:nodeID="Nb9f8803f62614aea96246dfd579bb2cb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:possedeBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001"/>
+    <aero:possedeBagage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+    <aero:voyageSur rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Boussad</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Manal</aero:prenom>
+    <aero:numeroPasseport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A12345678</aero:numeroPasseport>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourPassager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#voyageSur"/>
+    <rdfs:label xml:lang="fr">a pour passager</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdfs:subClassOf rdf:nodeID="N1382c5502b98477eb53057502d31960f"/>
+    <rdfs:label xml:lang="fr">Terminal</rdfs:label>
+    <rdfs:comment xml:lang="fr">Bâtiment d'un aéroport où les passagers sont accueillis, enregistrés et dirigés vers les portes.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBagage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdfs:label xml:lang="fr">possède le bagage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf3d107ccffb04f77b8cad7d943884c84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N18bf483cdc5e45948d02d105cddfda58"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0145be504d444fdc8ea5cb0768e3980b">
+    <rdf:first rdf:nodeID="N98b0447a649447ae9f49f0773ba7ccbf"/>
+    <rdf:rest rdf:nodeID="N6912d86aa84c4db2ba1d5f1d55e542f1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#paysOrigine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdfs:label xml:lang="fr">pays d'origine</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae110db4d7ed484ca8635fe585d25fd8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <ns1:body rdf:nodeID="Ndac92fe82589455da5988010a66b4c43"/>
+    <ns1:head rdf:nodeID="N86e233555dfb4d65a6615317df7d7069"/>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R2 - Vol international</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airline"/>
+    <aero:paysOrigine rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nomCompagnie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Air Algérie</aero:nomCompagnie>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH</aero:codeIATA>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif"/>
+    <aero:emploie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Benali"/>
+    <aero:opere rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:opere rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+    <aero:possedeAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH01"/>
+    <aero:possedeAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdfs:range rdf:nodeID="N70fb438f5fab4519aeb1ef3a3f9514f9"/>
+    <rdfs:label xml:lang="fr">classe de voyage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientACompagnie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdfs:label xml:lang="fr">appartient à la compagnie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9e2ac2a1ef09454491a25f1e516a8de9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pilotePar"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#pl"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+    <aero:aeroportDepart rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:aeroportArrivee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#IST"/>
+    <aero:operePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:utiliseAvion rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_TK01"/>
+    <aero:porteAttribuee rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <aero:aPourStatut rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Programme"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya"/>
+    <aero:pilotePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir"/>
+    <aero:aPourHotesseSteward rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz"/>
+    <aero:enConflitAvec rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:aPourPassager rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine"/>
+    <aero:numeroVol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TK654</aero:numeroVol>
+    <aero:dateHeureDepart rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T10:30:00</aero:dateHeureDepart>
+    <aero:dateHeureArrivee rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-15T15:30:00</aero:dateHeureArrivee>
+    <aero:retardMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</aero:retardMinutes>
+    <aero:aPourBillet rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_003"/>
+    <aero:transporteBagage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_002"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir"/>
+    <aero:aPourEquipage rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N193a7675d6e540b789ef37b45f0883c1">
+    <rdf:first rdf:nodeID="Nc3886d8f455847a19c01f24c743bd340"/>
+    <rdf:rest rdf:nodeID="N6ec2b0abe1be4be1aeeb0611487e0b93"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#opere">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#operePar"/>
+    <rdfs:label xml:lang="fr">opère</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N94e4b7a650ac4d9399b3153961eacf5b">
+    <rdf:first rdf:nodeID="N24c7b9c068184cd5b8ea36008bb5f5a8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87572ce467634add82813547f927362e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ncad807845823495996716acd10a7d5bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42be18a422604d1e9b433bb014caaa73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAPassager"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N85ada0f6f2e14393973f2d254ac38e8f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd93e05762c744d59f392fc56cfd05f8">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Programme"/>
+    <rdf:rest rdf:nodeID="N2a7122a13bd34f8e82606f11d6811957"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f59600651a9406cafcdd6a77b0245c6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N6afcd3ff3c8b4872a3b71f79a6c4f18c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cc6c5e043eb46eea407154cc1b9d826">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_002"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52acf739beed4d47bced2d23d6259a50">
+    <rdf:first rdf:nodeID="Nf2617ba01d06446cb9d61ab696c1bd99"/>
+    <rdf:rest rdf:nodeID="N425de984db414d02ab4087f1c12c5e6d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Haddad</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nadia</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-P-002</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-DZ-0512</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:nomTerminal rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Terminal 2</aero:nomTerminal>
+    <aero:aPourAgent rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk"/>
+    <aero:aPourAgent rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nomVille">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom de la ville</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf94c15fb7627458a86a3ff52967fbd18">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_003"/>
+    <rdf:rest rdf:nodeID="Nd968eec8e9684a4f9e145363e9ec30c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N902c4a2db71c4de58160f99aa602d3ae">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N231211ff44aa47a584822f88147229c8"/>
+    <rdf:rest rdf:nodeID="N0145be504d444fdc8ea5cb0768e3980b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nomAeroport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom de l'aéroport</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2ccc32361cbc42a0a052d34574c60c4f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <ns1:body rdf:nodeID="N0a78ffff3c4b4ba98edf9fc73c439d35"/>
+    <ns1:head rdf:nodeID="N745531183fcf4213a611ab16ab5e459c"/>
+    <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">R1 - Vol national</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique"/>
+    <aero:concerneVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:numeroBillet rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TKT-2026-001</aero:numeroBillet>
+    <aero:classeVoyage rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</aero:classeVoyage>
+    <aero:estDetenuPar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airport"/>
+    <aero:estDansVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+    <aero:nomAeroport rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aéroport Paris-Charles-de-Gaulle</aero:nomAeroport>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CDG</aero:codeIATA>
+    <aero:codeOACI rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LFPG</aero:codeOACI>
+    <aero:estAeroportArriveeDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_TK01">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <aero:appartientACompagnie rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:immatriculation rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TC-XAA</aero:immatriculation>
+    <aero:modele rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Airbus A321neo</aero:modele>
+    <aero:capacite rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">182</aero:capacite>
+    <aero:estUtilisePour rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8a1a93b2d1e049d1bf483190096a8de4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N873472a1fb934b5faf540e634f17952c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49353a5b5272444d89b73e7f01f63130">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4613082241f749a7a141647cb76ba582">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <rdf:rest rdf:nodeID="N491c6fa43a75457ab9f1bd6595ee3ee9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistreSur">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:label xml:lang="fr">enregistré sur</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc74e8ac3bce47c681250c1b3bc21604">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <rdf:rest rdf:nodeID="N933406e116d442bd88d3c0fa8e50e604"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6abb01937b1246dc92657a36b8bbbfe3">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N152ef2d2e3594c25a840b45f559ecb48"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Saidi</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lina</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-P-004</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-DZ-0688</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9cb1041c0c72495a85c30a7503bfa8ff">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroEtiquette">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro d'étiquette</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6433cd10894545e79a4c7e8d254314dc">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBillet"/>
+    <rdf:rest rdf:nodeID="N7b5f7a622ce3448fb5a8e1c75c0aa825"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b0d75dae65a4a40ae5ad51db0ef50f6">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mebarki</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rachid</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-P-003</aero:matricule>
+    <aero:numeroLicence rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIC-DZ-0603</aero:numeroLicence>
+    <aero:assureVol rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:subClassOf rdf:nodeID="N528f2b104b134ca4a3bd7d459380d3da"/>
+    <rdfs:label xml:lang="fr">Agent d'enregistrement</rdfs:label>
+    <rdfs:comment xml:lang="fr">Employé qui, dans un terminal, enregistre les passagers et leurs bagages.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d9f0277c943446e8330b5b16262ce3c">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+    <rdf:rest rdf:nodeID="N19ce6cc1bad542fd9dffa49c975fa55f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N73e0813edde744359314570ba6e3284a">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Saidi"/>
+    <rdf:rest rdf:nodeID="Nf10ec272da434cc59ec60e7578f95743"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <aero:employePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirAlgerie"/>
+    <aero:nationalite rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:travailleA rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:nom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cherif</aero:nom>
+    <aero:prenom rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karim</aero:prenom>
+    <aero:matricule rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-A-031</aero:matricule>
+    <aero:aEnregistre rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61a0ff3bacdd4b578e64ea6bb71b1d8a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N558082f9e1524ee981b7fdae38f9ac0e">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule"/>
+    <rdf:rest rdf:nodeID="Nfdec90efd4ff4e7abe1acdd39c7bb65e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N641b388a56b6408c888ba50e28e19581">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N97a475d0a8cb46dfa236a7d0d5c0016a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neaae0e3bd5e848a9a788359eea56ef77">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:rest rdf:nodeID="N7371db106b12455d9bade3117fef3261"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na311a556de314f3f9d77aa80ecc9c7df">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie"/>
+    <rdf:rest rdf:nodeID="Ndc74e8ac3bce47c681250c1b3bc21604"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N152ef2d2e3594c25a840b45f559ecb48">
+    <rdf:first rdf:nodeID="N06cdea09c75c4b92b2e0f8dcae72d1cb"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroVol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro de vol</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdfs:subClassOf rdf:nodeID="N1f600d0f49f9477c957ffc162ed6d82d"/>
+    <rdfs:label xml:lang="fr">Porte d'embarquement</rdfs:label>
+    <rdfs:comment xml:lang="fr">Point d'accès d'un terminal par lequel les passagers rejoignent l'avion.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30b10838c5384a44a343a03b9b1860cd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4098cc858801475c9c35153b664a9966">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportArrivee"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N573433023c1a45fc86f518a4a98e9bdb">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:rest rdf:nodeID="N41789eee16b14ce6808de9e02b157c0a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:numeroPorte rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A1</aero:numeroPorte>
+    <aero:estAttribueeA rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1020"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55e51d59565b42df9c935f47ef420d7a">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif"/>
+    <rdf:rest rdf:nodeID="Nf5a55cd2284a4b4681a83ef9cef6d575"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/City"/>
+    <aero:estDansPays rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1"/>
+    <aero:nomVille rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alger</aero:nomVille>
+    <aero:aPourAeroport rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportDepart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdfs:label xml:lang="fr">aéroport de départ</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0</owl:versionInfo>
+    <rdfs:label xml:lang="fr">AeroOnto - Ontologie du domaine aéroportuaire</rdfs:label>
+    <rdfs:comment xml:lang="fr">AeroOnto représente formellement les connaissances du domaine aéroportuaire (vols, aéroports, terminaux, portes d'embarquement, compagnies aériennes, avions, passagers, billets, bagages, employés, villes et pays) afin de permettre l'interrogation, le raisonnement et le partage interopérable de ces données sur le Web sémantique.</rdfs:comment>
+    <dc:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOUSSAD Manal</dc:creator>
+    <dc:creator rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MEZIANI Melissa</dc:creator>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N65cc87d5756b499cbda7f68318452c01"/>
+    <rdfs:label xml:lang="fr">Statut de vol</rdfs:label>
+    <rdfs:comment xml:lang="fr">Ensemble fermé des états possibles d'un vol.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf9975ea23b54eb8a03c1ac4042ac974">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6613f6c36f141f687c5a68e12d5a4b8">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdf:rest rdf:nodeID="N6618870725e34361ac474bf88811c4d4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Turquie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Country"/>
+    <aero:contient rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#IST"/>
+    <aero:nomPays rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Turquie</aero:nomPays>
+    <aero:codeISO rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TR</aero:codeISO>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya"/>
+    <aero:aPourRessortissant rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz"/>
+    <aero:estPaysOrigineDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#TurkishAirlines"/>
+    <aero:aPourVille rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Istanbul"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3e0692826c14ce38c20d5ba92fac59a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroLicence"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49b64091b0624cfe8b39246682a62715">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <rdf:rest rdf:nodeID="Ne8aff91402a14e2c8a47dcade15e4f31"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeAvion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientACompagnie"/>
+    <rdfs:label xml:lang="fr">possède l'avion</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncd3cae3befd747868a22a37385aa5745">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#h">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b4461337493440384590d63e8645661">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistreSur"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb62414be79b9477ea5fe2f12dfc1c07f">
+    <rdf:first rdf:nodeID="N280bb6bb4ae9489799059a25488a60f7"/>
+    <rdf:rest rdf:nodeID="N6dc038ebaef94f43ab33f096da382e00"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nationalite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdfs:label xml:lang="fr">nationalité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc62f35927fd04db29fbeee5de29c9907">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeISO"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ec2b0abe1be4be1aeeb0611487e0b93">
+    <rdf:first rdf:nodeID="Nf2c5c6d3ffc34e8782670ce0c9b280a5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nomPays">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom du pays</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neae69c008c464678a2e079fb99637d89">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+    <rdf:rest rdf:nodeID="N782672d0c27b40408a8366281ebbddba"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureArrivee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    <rdfs:label xml:lang="fr">date et heure d'arrivée</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N870dfc5523454eb9b6613505470ef3c8">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Paris"/>
+    <rdf:rest rdf:nodeID="Nec8bb84b72d94743a758254f0f427eb3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6249649a0f1c4b0ca2e5a8e30b15fb00">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:rest rdf:nodeID="N32b0f8907b724338863ead15430e5dd5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1495e070eaab4c0381686676471546ef">
+    <rdf:first rdf:nodeID="Nd6750c9c48f94f4b959e5e64450859d5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne567565b3e3f496b8235e18a035a4f06">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#utiliseAvion"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90be29488c204b76af1370bad965c3f7">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#h"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="fr">Infrastructure</rdfs:label>
+    <rdfs:comment xml:lang="fr">Installation physique d'un aéroport.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#transporteBagage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistreSur"/>
+    <rdfs:label xml:lang="fr">transporte le bagage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#prenom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">prénom</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estPaysOrigineDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#paysOrigine"/>
+    <rdfs:label xml:lang="fr">est le pays d'origine de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79608fa100b44518a714c0667aceb4cc">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <rdf:rest rdf:nodeID="N2092e54e7313464c98f90caf9e9dca5f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:nodeID="N4f59600651a9406cafcdd6a77b0245c6"/>
+    <rdfs:range rdf:nodeID="N32ea172c52364704bb5405f66a5ad206"/>
+    <rdfs:label xml:lang="fr">est situé dans</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc3886d8f455847a19c01f24c743bd340">
+    <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</xsd:minExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nomCompagnie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom de la compagnie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2092e54e7313464c98f90caf9e9dca5f">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ORN"/>
+    <rdf:rest rdf:nodeID="N2437b97b38644836a32aabed0a5a95a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf10ec272da434cc59ec60e7578f95743">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Kaya"/>
+    <rdf:rest rdf:nodeID="Ne5439aaf813045c482083e7f3f6e798e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68f42e0628f447b0926c4d0160cfa199">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletEconomique"/>
+    <rdf:rest rdf:nodeID="Nd15d2d4ad2014d2db3e751bbafdb200f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_B2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal2"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Alger"/>
+    <aero:estSitueDans rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG"/>
+    <aero:numeroPorte rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B2</aero:numeroPorte>
+    <aero:estAttribueeA rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:estAttribueeA rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeISO">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">code ISO</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAeroport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <rdfs:label xml:lang="fr">a pour aéroport</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estAeroportArriveeDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportArrivee"/>
+    <rdfs:label xml:lang="fr">est l'aéroport d'arrivée de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourEquipage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:label xml:lang="fr">a pour équipage</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/Airport">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a2b0760267547c694a82f3fa5eb8940">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nc2ffab4d5ca34faeb4fd79cd23612258"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndcdbae6a06654a1d8a76652695ab336d">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="N193a7675d6e540b789ef37b45f0883c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b48d9dea0014ed78f35c29a32a5b950">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
+    <rdf:rest rdf:nodeID="N521d5479001e43ec804392427a807918"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#immatriculation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">immatriculation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#retardMinutes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">retard en minutes</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#pl">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <aero:estStatutDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#appartientAPassager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#possedeBagage"/>
+    <rdfs:label xml:lang="fr">appartient au passager</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncad807845823495996716acd10a7d5bd">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager"/>
+    <rdf:rest rdf:nodeID="N55987ad48a5e4d798a67f6abb57f70a9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N491c6fa43a75457ab9f1bd6595ee3ee9">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Porte_A1"/>
+    <rdf:rest rdf:nodeID="Nbbd81b0abbbb4ce4a5aec07aec90fc88"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6088e0a095b24511b1966daaae885760">
+    <rdf:rest rdf:nodeID="Nae83e7f8fa634f3ea7a0cd1a9acd3b62"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</rdf:first>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86e233555dfb4d65a6615317df7d7069">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N85ada0f6f2e14393973f2d254ac38e8f"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estUtilisePour">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#utiliseAvion"/>
+    <rdfs:label xml:lang="fr">est utilisé pour</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8641fb6d65374d7bab833d9e9d8a7bf9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6dd4fa21f9024f90a91f40d7068e47bf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N745531183fcf4213a611ab16ab5e459c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N24d5641495f24057b830be9093f12aed"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#codeIATA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:nodeID="N34818f2bb5744db5a9d6eb6e9064c449"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">code IATA</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42e1e3b4b5e6474a8dce12d2695ee57b">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdf:rest rdf:nodeID="N517ab1e9169b4a3c8dd5fdd0a07c962f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:label xml:lang="fr">en conflit avec</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourBillet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
+    <rdfs:label xml:lang="fr">a pour billet</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac9255d5af7b4689b7acc56d322587f3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#matricule"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf7f1227487fe40f9908b25b0257bcfe5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistrePar"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2eb4996a46c045cc85bcddd8b84a7147">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdf:rest rdf:nodeID="N7ebd415622a74aa59e5ee708da49422c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdfs:subPropertyOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+    <rdfs:label xml:lang="fr">est dans la ville</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#a1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#operePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdfs:label xml:lang="fr">opéré par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd968eec8e9684a4f9e145363e9ec30c9">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+    <rdf:rest rdf:nodeID="Nbcb01878cd784bcb9da127401abbff9c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#matricule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">matricule</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5439aaf813045c482083e7f3f6e798e">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Demir"/>
+    <rdf:rest rdf:nodeID="N3e89115ad969483995f3dee51485e2e0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdfs:subPropertyOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+    <rdfs:label xml:lang="fr">est dans le pays</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00ba60cf49d540a28cd9656c0d0db236">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <rdf:rest rdf:nodeID="N2eb4996a46c045cc85bcddd8b84a7147"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N231211ff44aa47a584822f88147229c8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N242766dcefab4741910402adb8b301ea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage"/>
+    <owl:onDataRange rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N617aa6f2a12f4f70ae1a12888fee817c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N46e4f7384a464a709a6158762875f4a8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aeroportDepart"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Aeroport"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#faitPartieEquipageDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourEquipage"/>
+    <rdfs:label xml:lang="fr">fait partie de l'équipage de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a5e20e97bf940c1a310e68481b0e0d9">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdf:rest rdf:nodeID="Neaae0e3bd5e848a9a788359eea56ef77"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#estStatutDe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourStatut"/>
+    <rdfs:label xml:lang="fr">est le statut de</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb8c22d810c94e5ea58a0fc7211e4fe8">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Haddad"/>
+    <rdf:rest rdf:nodeID="Ne5b5cbbda2044c30a0eb8a835d07e183"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na3abfc66c69f45a1ba58d305e2dab9d6">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N136e29c0cabb486f9a332f4a6cd52b67"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#modele">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">modèle</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N39695577416a47eabf3abc9263f3483c">
+    <rdf:first rdf:nodeID="Ndf9975ea23b54eb8a03c1ac4042ac974"/>
+    <rdf:rest rdf:nodeID="Nca7c5d24adbf4def9df494b6d86529df"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne20060f46d5f440d8e5bdc3e976cc72f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#poids"/>
+    <owl:someValuesFrom rdf:nodeID="Ndcdbae6a06654a1d8a76652695ab336d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Annule">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirFrance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Airline"/>
+    <aero:paysOrigine rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#France"/>
+    <aero:nomCompagnie rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Air France</aero:nomCompagnie>
+    <aero:codeIATA rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AF</aero:codeIATA>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba763b61bd7945c5b037899b8b742596">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansVille"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#a1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#c2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc48cf756e3144b799193053a8be690e6">
+    <rdf:first rdf:nodeID="N90be29488c204b76af1370bad965c3f7"/>
+    <rdf:rest rdf:nodeID="N94e4b7a650ac4d9399b3153961eacf5b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32c34c2ea78a4c5185c2831e2dd69fc5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N83ba006db80d4c7d84a3a5af5f8e146a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N573433023c1a45fc86f518a4a98e9bdb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24c7b9c068184cd5b8ea36008bb5f5a8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb26a694da3454b3db4dd890385aea286">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Retarde"/>
+    <rdf:rest rdf:nodeID="N558082f9e1524ee981b7fdae38f9ac0e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <owl:equivalentClass rdf:nodeID="N1a2b0760267547c694a82f3fa5eb8940"/>
+    <rdfs:label xml:lang="fr">Passager</rdfs:label>
+    <rdfs:comment xml:lang="fr">Personne qui possède au moins un billet.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N42be18a422604d1e9b433bb014caaa73"/>
+    <rdfs:subClassOf rdf:nodeID="N4b4461337493440384590d63e8645661"/>
+    <rdfs:subClassOf rdf:nodeID="Nf7f1227487fe40f9908b25b0257bcfe5"/>
+    <rdfs:subClassOf rdf:nodeID="Ne20060f46d5f440d8e5bdc3e976cc72f"/>
+    <rdfs:label xml:lang="fr">Bagage</rdfs:label>
+    <rdfs:comment xml:lang="fr">Bien d'un passager, enregistré par un agent et transporté en soute sur un vol.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#porteAttribuee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+    <rdfs:label xml:lang="fr">porte attribuée</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae83e7f8fa634f3ea7a0cd1a9acd3b62">
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Affaires</rdf:first>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3ba55658c234121a3e88e38d8196aa3">
+    <rdf:first rdf:nodeID="N8a1a93b2d1e049d1bf483190096a8de4"/>
+    <rdf:rest rdf:nodeID="N1495e070eaab4c0381686676471546ef"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/ontology/City">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c0ec2bf9e5c4ac4b0e6bf6904ddc56d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#assureVol"/>
+    <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78bd903091044f02a005fa8a7c093c38">
+    <rdf:first rdf:nodeID="N4ad145e2d99a4476b00822033db8a6e2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#c1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <aero:enregistreSur rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <aero:enregistrePar rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Cherif"/>
+    <aero:numeroEtiquette rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AH-457812</aero:numeroEtiquette>
+    <aero:poids rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21.5</aero:poids>
+    <aero:appartientAPassager rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Manal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d54da460141418fa5354516ffcfaec6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N68f42e0628f447b0926c4d0160cfa199"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ade33bfc0db41019070719ecb02c9f3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:nodeID="N87572ce467634add82813547f927362e"/>
+    <rdfs:subClassOf rdf:nodeID="N76d80fd46ef646d5b3390a05bf3a0fff"/>
+    <rdfs:label xml:lang="fr">Personne</rdfs:label>
+    <rdfs:comment xml:lang="fr">Être humain impliqué dans un vol, comme passager ou comme employé.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97a475d0a8cb46dfa236a7d0d5c0016a">
+    <rdf:first rdf:nodeID="N8b0d75dae65a4a40ae5ad51db0ef50f6"/>
+    <rdf:rest rdf:nodeID="N78bd903091044f02a005fa8a7c093c38"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08ff017e2f9341a2a828cb2f64153ca1">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AlHeure"/>
+    <rdf:rest rdf:nodeID="Nb26a694da3454b3db4dd890385aea286"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#Programme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#StatutVol"/>
+    <aero:estStatutDe rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_TK654"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfbf53dc9aaf64c6db36e43a32b81c3d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N42e1e3b4b5e6474a8dce12d2695ee57b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19ce6cc1bad542fd9dffa49c975fa55f">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol_AH1006"/>
+    <rdf:rest rdf:nodeID="Nc00e85c175154bf79a9d8cde6daafdef"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N680191cae6fd4a9795a4c386a9b7bb45">
+    <rdf:first rdf:nodeID="N790f790742d34e1e96784540eb3f9e66"/>
+    <rdf:rest rdf:nodeID="N9f8d7b5e6e114ee5b3817ecbe36d72f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N933406e116d442bd88d3c0fa8e50e604">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Oran"/>
+    <rdf:rest rdf:nodeID="N870dfc5523454eb9b6613505470ef3c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N046f8099277944318e646806c478d0d5">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_001"/>
+    <rdf:rest rdf:nodeID="N8be8a403afff4f8e99121d45a30bb2b4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N419cbf83c30841d1bf1981591a1fd7b6">
+    <rdf:first rdf:nodeID="N8c377447621844f59715c01c95e6f290"/>
+    <rdf:rest rdf:nodeID="Nc48cf756e3144b799193053a8be690e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6750c9c48f94f4b959e5e64450859d5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#c2"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#p"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70fb438f5fab4519aeb1ef3a3f9514f9">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:oneOf rdf:nodeID="N6088e0a095b24511b1966daaae885760"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#nomTerminal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">nom du terminal</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf302da15b4aa435e875f83cd2c999df3">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Programme"/>
+    <rdf:rest rdf:nodeID="N08ff017e2f9341a2a828cb2f64153ca1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N18bf483cdc5e45948d02d105cddfda58">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <rdf:rest rdf:nodeID="N80b18e8c4fb7437aa6f98c822c822533"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N228c96dfe7214a47a6c2cf65eb28e74b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#classeVoyage"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Economique</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6afcd3ff3c8b4872a3b71f79a6c4f18c">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Infrastructure"/>
+    <rdf:rest rdf:nodeID="N10cbc4367d2f4336b8e1c7a2bf8dff65"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N521d5479001e43ec804392427a807918">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolInternational"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N425de984db414d02ab4087f1c12c5e6d">
+    <rdf:first rdf:nodeID="N4098cc858801475c9c35153b664a9966"/>
+    <rdf:rest rdf:nodeID="N680191cae6fd4a9795a4c386a9b7bb45"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N136e29c0cabb486f9a332f4a6cd52b67">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enConflitAvec"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne18ebd1746b4483cb220d6eeb7fbbd00">
+    <rdf:first rdf:nodeID="N61a0ff3bacdd4b578e64ea6bb71b1d8a"/>
+    <rdf:rest rdf:nodeID="N9f00d0aca39640809119076fde7076e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N769430de47b440d7b5023249b2da0fd6">
+    <rdf:first rdf:nodeID="Nd86602de59344e0cb0eb99948bbd71f3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3e89115ad969483995f3dee51485e2e0">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Lounis"/>
+    <rdf:rest rdf:nodeID="Na96b12c508af42cfbd40057ce1f76e46"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4389ff51959e48bd9e59f5e3e72d292b">
+    <rdf:first rdf:nodeID="N6de0a2875b3b41a18c6c0d05518d7ddc"/>
+    <rdf:rest rdf:nodeID="N419cbf83c30841d1bf1981591a1fd7b6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#capacite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="fr">capacité</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N19b6e1b7bbbc4a508829c8002de2d258">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourHotesseSteward"/>
+    <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HotesseSteward"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7111412006247bbacbeb53d4a0be2cf">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage_001"/>
+    <rdf:rest rdf:nodeID="N7cc6c5e043eb46eea407154cc1b9d826"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#numeroLicence">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="fr">numéro de licence</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65a1fcbd841f4d6f8a4628ee5b0be9f3">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#ALG_Terminal1"/>
+    <rdf:rest rdf:nodeID="N4613082241f749a7a141647cb76ba582"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndac92fe82589455da5988010a66b4c43">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="Nc5a189bbe1b64209ac824b4180cf2d9a"/>
+    <rdf:rest rdf:nodeID="N294d3d4523d849b49cea341d6dbda0dd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c51e13ab1894d24ab9580319d22988b">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH02"/>
+    <rdf:rest rdf:nodeID="N30a40285befb4ac9872ea9831a55b25d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f8d7b5e6e114ee5b3817ecbe36d72f4">
+    <rdf:first rdf:nodeID="N32c34c2ea78a4c5185c2831e2dd69fc5"/>
+    <rdf:rest rdf:nodeID="Nd3ba55658c234121a3e88e38d8196aa3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78f21ad4e6584ff2930c5423ffd6b333">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N294d3d4523d849b49cea341d6dbda0dd">
+    <rdf:first rdf:nodeID="Ne1719f2b5c24450bac0e4500fb6c1adb"/>
+    <rdf:rest rdf:nodeID="Nb62414be79b9477ea5fe2f12dfc1c07f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75d4cd4b4b7b4435aa30e75b3ed73ffe">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#IST"/>
+    <rdf:rest rdf:nodeID="N65a1fcbd841f4d6f8a4628ee5b0be9f3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52ac3b78e024405aa81da1c6f755d126">
+    <rdf:first rdf:nodeID="N6595f8f9e22741fead3c46c89457c3a5"/>
+    <rdf:rest rdf:nodeID="Nb7b38e0db9cd439b8a12f38b84d617e3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#travailleA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+    <rdfs:label xml:lang="fr">travaille au terminal</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca7c5d24adbf4def9df494b6d86529df">
+    <rdf:first rdf:nodeID="N30b10838c5384a44a343a03b9b1860cd"/>
+    <rdf:rest rdf:nodeID="Ne18ebd1746b4483cb220d6eeb7fbbd00"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32b0f8907b724338863ead15430e5dd5">
+    <rdf:first rdf:nodeID="N60c78875f5ff452d9db7d0f33b42522d"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32ea172c52364704bb5405f66a5ad206">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N5a5e20e97bf940c1a310e68481b0e0d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0a78ffff3c4b4ba98edf9fc73c439d35">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N9cb1041c0c72495a85c30a7503bfa8ff"/>
+    <rdf:rest rdf:nodeID="N52acf739beed4d47bced2d23d6259a50"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13551fedfce342f185c7b5155ee3defb">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Passager_Amine"/>
+    <rdf:rest rdf:nodeID="Nd7111412006247bbacbeb53d4a0be2cf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66bc567469744feab60f2d238d82754b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#paysOrigine"/>
+    <owl:onClass rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30a40285befb4ac9872ea9831a55b25d">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_TK01"/>
+    <rdf:rest rdf:nodeID="N2b286493566f419a8565e92cb04551ad"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aEnregistre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistrePar"/>
+    <rdfs:label xml:lang="fr">a enregistré</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#m">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#travailleA"/>
+    <rdfs:label xml:lang="fr">a pour agent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd15d2d4ad2014d2db3e751bbafdb200f">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6912d86aa84c4db2ba1d5f1d55e542f1">
+    <rdf:first rdf:nodeID="N3c826f7d18b047cc9aea43beece44d26"/>
+    <rdf:rest rdf:nodeID="N944d28c0a1df41e091e4c54632caa16d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7b38e0db9cd439b8a12f38b84d617e3">
+    <rdf:first rdf:nodeID="N7596427b1e624806af895f882f2d7051"/>
+    <rdf:rest rdf:nodeID="Nc7e0375c85764f43a6a648055fa3f6b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55987ad48a5e4d798a67f6abb57f70a9">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Employe"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bac61b8cf9c4178a356e9cf2932d6b1">
+    <rdf:first rdf:nodeID="N8641fb6d65374d7bab833d9e9d8a7bf9"/>
+    <rdf:rest rdf:nodeID="Ne80719a4247f4dc3ad1c94960ee8d2b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#enregistrePar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Bagage"/>
+    <rdfs:range rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <rdfs:label xml:lang="fr">enregistré par</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f34dcb18a6e45388f3993c49c82282d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ncba89976cdf141b1a33f9263208e413b"/>
+    <rdfs:subClassOf rdf:nodeID="Ne6229a7dd59243abbd74373c46e3e0e1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6237020717db4c0dbc0801b1b54d40f3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#sertSurVol"/>
+    <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe22503e25e74d9ea767038d675d17d9">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+    <rdf:first rdf:nodeID="N3286105afb3e4062aae139e6402e6b56"/>
+    <rdf:rest rdf:nodeID="N0bac61b8cf9c4178a356e9cf2932d6b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb235b8eb253a4f59978001c3da34c89b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N8b48d9dea0014ed78f35c29a32a5b950"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76b1395622804aea9c8e169caf2acf2c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N8d91058e1a7644e8bd56c92eed31ce20"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7371db106b12455d9bade3117fef3261">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N517ab1e9169b4a3c8dd5fdd0a07c962f">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Ville"/>
+    <rdf:rest rdf:nodeID="Ne6613f6c36f141f687c5a68e12d5a4b8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8fd79b545a604eb8baed3f72ceea6390">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N6249649a0f1c4b0ca2e5a8e30b15fb00"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9f8803f62614aea96246dfd579bb2cb">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AirFrance"/>
+    <rdf:rest rdf:nodeID="Ncbc28a8a8dca4687b7491c46c3fc5dde"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76d80fd46ef646d5b3390a05bf3a0fff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#nationalite"/>
+    <owl:allValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pays"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f00d0aca39640809119076fde7076e7">
+    <rdf:first rdf:nodeID="Ncd3cae3befd747868a22a37385aa5745"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4fb64d5d7bde47f49aa786176682e245">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Personne"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#contient">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+    <rdfs:label xml:lang="fr">contient</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://anonymous">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7ebd415622a74aa59e5ee708da49422c">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdf:rest rdf:nodeID="Nac002ea211944dc49352b70573c64a46"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/elements/1.1/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9118b30862f48c8bf34e751834d4e46">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#AgentEnregistrement"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N34818f2bb5744db5a9d6eb6e9064c449">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N58d8187da5174984a5af177fdd99ac0c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#BilletAffaires">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet"/>
+    <owl:equivalentClass rdf:nodeID="N8fd79b545a604eb8baed3f72ceea6390"/>
+    <rdfs:label xml:lang="fr">Billet affaires</rdfs:label>
+    <rdfs:comment xml:lang="fr">Billet dont la classe de voyage est « Affaires ».</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ad145e2d99a4476b00822033db8a6e2">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">853</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24d5641495f24057b830be9093f12aed">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <ns1:classPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#VolNational"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncba89976cdf141b1a33f9263208e413b">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Vol"/>
+    <rdf:rest rdf:nodeID="N99f8eb8cf9fb4e31811b260c2e76416c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b5f7a622ce3448fb5a8e1c75c0aa825">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#concerneVol"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#p2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2437b97b38644836a32aabed0a5a95a3">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CDG"/>
+    <rdf:rest rdf:nodeID="N75d4cd4b4b7b4435aa30e75b3ed73ffe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne80719a4247f4dc3ad1c94960ee8d2b7">
+    <rdf:first rdf:nodeID="N9e2ac2a1ef09454491a25f1e516a8de9"/>
+    <rdf:rest rdf:nodeID="N4389ff51959e48bd9e59f5e3e72d292b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N588a9cfd51514cac9459f205770e962e">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Avion_AH01"/>
+    <rdf:rest rdf:nodeID="N6c51e13ab1894d24ab9580319d22988b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf5a55cd2284a4b4681a83ef9cef6d575">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Agent_Ozturk"/>
+    <rdf:rest rdf:nodeID="N3d9f0277c943446e8330b5b16262ce3c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#p1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfdec90efd4ff4e7abe1acdd39c7bb65e">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Algerie"/>
+    <rdf:rest rdf:nodeID="Nf79b1b73b5dd4465af4133a4d7efb0a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f0804541ebc43ecb7bd034ee8c4634e">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#CompagnieAerienne"/>
+    <rdf:rest rdf:nodeID="N00ba60cf49d540a28cd9656c0d0db236"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#a2">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne8aff91402a14e2c8a47dcade15e4f31">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#PorteEmbarquement"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#aPourVille">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <owl:inverseOf rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estDansPays"/>
+    <rdfs:label xml:lang="fr">a pour ville</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#v">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N944d28c0a1df41e091e4c54632caa16d">
+    <rdf:first rdf:nodeID="N3bdf5f954414499a90d74e294f227171"/>
+    <rdf:rest rdf:nodeID="N52ac3b78e024405aa81da1c6f755d126"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f600d0f49f9477c957ffc162ed6d82d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#estSitueDans"/>
+    <owl:someValuesFrom rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Terminal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc451a964f9b6485593ddcd5854be3040">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nf302da15b4aa435e875f83cd2c999df3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c377447621844f59715c01c95e6f290">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+    <ns1:propertyPredicate rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#dateHeureDepart"/>
+    <ns1:argument1 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#v1"/>
+    <ns1:argument2 rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#h"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6dc038ebaef94f43ab33f096da382e00">
+    <rdf:first rdf:nodeID="Nba763b61bd7945c5b037899b8b742596"/>
+    <rdf:rest rdf:nodeID="N39695577416a47eabf3abc9263f3483c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#p">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne5b5cbbda2044c30a0eb8a835d07e183">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Pilote_Mebarki"/>
+    <rdf:rest rdf:nodeID="N73e0813edde744359314570ba6e3284a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8be8a403afff4f8e99121d45a30bb2b4">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#Billet_002"/>
+    <rdf:rest rdf:nodeID="Nf94c15fb7627458a86a3ff52967fbd18"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na96b12c508af42cfbd40057ce1f76e46">
+    <rdf:first rdf:resource="https://melissameziani.github.io/ontologie-aeroport/aeroport#HS_Yilmaz"/>
+    <rdf:rest rdf:nodeID="N55e51d59565b42df9c935f47ef420d7a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2c5c6d3ffc34e8782670ce0c9b280a5">
+    <xsd:maxInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32.0</xsd:maxInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://melissameziani.github.io/ontologie-aeroport/aeroport#g">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06cdea09c75c4b92b2e0f8dcae72d1cb">
+    <xsd:minExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</xsd:minExclusive>
+  </rdf:Description>
+</rdf:RDF>
